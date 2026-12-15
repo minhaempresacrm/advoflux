@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AdvoFlux">
+  <title>AdvoFlux</title>
+  <!-- Favicon / ícone de app 1:1 -->
+  <rect width="64" height="64" rx="14" fill="#0E1116"/>
+  <g transform="translate(6 8.5) scale(0.75)">
+    <path d="M10 52 L32 10 L54 52" fill="none" stroke="#F5F3EE" stroke-width="8" stroke-linejoin="miter"/>
+    <path d="M18 38 H60" fill="none" stroke="#C6A15B" stroke-width="6.5" stroke-linecap="round"/>
+  </g>
+</svg>
